@@ -1,0 +1,5 @@
+crewai==1.5.0
+crewai-tools
+langchain-google-genai
+python-dotenv
+neatlogs
