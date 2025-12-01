@@ -1,5 +1,4 @@
 crewai==1.5.0
-crewai-tools
+crewai-tools==1.5.0
 langchain-google-genai
 python-dotenv
-neatlogs
