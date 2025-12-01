@@ -1,6 +1,10 @@
 from crewai import Crew, Process
 from tasks import research_task, write_task
 from agents import news_researcher, news_writer
+import neatlogs
+import os
+
+neatlogs.init(os.getenv("NEATLOGS_API_KEY"))
 
 crew = Crew(
     agents=[news_researcher, news_writer],
